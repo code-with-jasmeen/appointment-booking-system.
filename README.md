@@ -164,7 +164,3 @@ vercel --prod
 - src/ — React application and UI components
 - src/controllers — API route handlers
 - migrations/ and seeders/ — DB schema and fixtures
-
----
-
-_Generated: 2025-10-28_
